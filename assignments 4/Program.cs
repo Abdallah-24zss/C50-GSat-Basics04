@@ -60,20 +60,40 @@
             // and print pages afterward.
             // What do you expect to see, and why?
 
-            static void AddBonusPages(int pages)
-            {
-                pages += 50;
-            }
+            //static void AddBonusPages(int pages)
+            //{
+            //    pages += 50;
+            //}
 
-            int pages = 400;
+            //int pages = 400;
 
-            AddBonusPages(pages);
+            //AddBonusPages(pages);
 
-            Console.WriteLine(pages);
+            //Console.WriteLine(pages);
 
             // Output: 400
             // Because int is a value type and is passed by value.
             // The method modifies a copy of the original variable.
+
+            #endregion
+
+            #region Q6
+
+            // Write a method ApplyDiscount(double[] prices) that subtracts
+            // 5 from prices[0]. Call it with double[] prices = { 25.5, 40.0 };
+            // and print prices[0] afterward.
+            // What do you expect to see, and why?
+
+            static void ApplyDiscount(double[] prices)
+            {
+                prices[0] -= 5;
+            }
+            double[] bookPrices = { 25.5, 40.0 };
+            ApplyDiscount(bookPrices);
+            Console.WriteLine(bookPrices[0]);
+            // Output: 20.5
+            // Because arrays are reference types,
+            // the method modifies the original array elements.
 
             #endregion
         }
