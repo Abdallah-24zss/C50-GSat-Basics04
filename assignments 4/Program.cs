@@ -177,12 +177,32 @@
             // Using the PrintBookInfo method from the question above,
             // call it by naming the parameters, passing pages before title.
 
-            static void PrintBookInfo(string title, int pages = 300)
+            //static void PrintBookInfo(string title, int pages = 300)
+            //{
+            //    Console.WriteLine("Book title: " + title);
+            //    Console.WriteLine("Pages: " + pages);
+            //}
+            //PrintBookInfo(pages: 400, title: "Clean Code");
+
+            #endregion
+
+            #region Q12
+
+            // Write a method TotalCopies(params int[] copies)
+            // that returns the sum of all copies.
+            // Call it with different numbers of arguments.
+
+            static int TotalCopies(params int[] copies)
             {
-                Console.WriteLine("Book title: " + title);
-                Console.WriteLine("Pages: " + pages);
+                int total = 0;
+                foreach (int copy in copies)
+                {
+                    total += copy;
+                }
+                return total;
             }
-            PrintBookInfo(pages: 400, title: "Clean Code");
+            Console.WriteLine(TotalCopies(3, 5));
+            Console.WriteLine(TotalCopies(3, 5, 7, 2));
 
             #endregion
         }
