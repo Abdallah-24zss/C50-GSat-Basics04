@@ -162,13 +162,27 @@
             // where pages is optional. Call it once with only a title,
             // and once passing both a title and pages.
 
+            //static void PrintBookInfo(string title, int pages = 300)
+            //{
+            //    Console.WriteLine("Book title: " + title);
+            //    Console.WriteLine("Pages: " + pages);
+            //}
+            //PrintBookInfo("Clean Code");
+            //PrintBookInfo("Clean Code", 400);
+
+            #endregion
+
+            #region Q11
+
+            // Using the PrintBookInfo method from the question above,
+            // call it by naming the parameters, passing pages before title.
+
             static void PrintBookInfo(string title, int pages = 300)
             {
                 Console.WriteLine("Book title: " + title);
                 Console.WriteLine("Pages: " + pages);
             }
-            PrintBookInfo("Clean Code");
-            PrintBookInfo("Clean Code", 400);
+            PrintBookInfo(pages: 400, title: "Clean Code");
 
             #endregion
         }
