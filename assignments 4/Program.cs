@@ -84,16 +84,36 @@
             // and print prices[0] afterward.
             // What do you expect to see, and why?
 
-            static void ApplyDiscount(double[] prices)
-            {
-                prices[0] -= 5;
-            }
-            double[] bookPrices = { 25.5, 40.0 };
-            ApplyDiscount(bookPrices);
-            Console.WriteLine(bookPrices[0]);
+            //static void ApplyDiscount(double[] prices)
+            //{
+            //    prices[0] -= 5;
+            //}
+            //double[] bookPrices = { 25.5, 40.0 };
+            //ApplyDiscount(bookPrices);
+            //Console.WriteLine(bookPrices[0]);
             // Output: 20.5
             // Because arrays are reference types,
             // the method modifies the original array elements.
+
+            #endregion
+
+            #region Q7
+
+            // Rewrite the method from question 5 as
+            // AddBonusPagesByRef(ref int pages) using ref.
+            // Call it and print pages afterward.
+            // How is the result different from question 5?
+
+            static void AddBonusPagesByRef(ref int pages)
+            {
+                pages += 50;
+            }
+            int Pages = 400;
+            AddBonusPagesByRef(ref Pages);
+            Console.WriteLine(Pages);
+
+            // Output: 450
+            // Unlike Q5, ref modifies the original variable.
 
             #endregion
         }
