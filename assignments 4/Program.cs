@@ -39,17 +39,17 @@
 
             #endregion
 
-            #region 4
+            #region Q4
 
             // Write a method PrintBookTitle(string title) 
             // that prints "Book title: " + title.
             // Call it with "Clean Code".
 
-            //static void PrintBookTitle(string title)
-            //{
-            //    Console.WriteLine("Book title: " + title);
-            //}
-            //PrintBookTitle("Clean Code");
+            static void PrintBookTitle(string title)
+            {
+                Console.WriteLine("Book title: " + title);
+            }
+            PrintBookTitle("Clean Code");
 
             #endregion
 
@@ -192,17 +192,17 @@
             // that returns the sum of all copies.
             // Call it with different numbers of arguments.
 
-            static int TotalCopies(params int[] copies)
-            {
-                int total = 0;
-                foreach (int copy in copies)
-                {
-                    total += copy;
-                }
-                return total;
-            }
-            Console.WriteLine(TotalCopies(3, 5));
-            Console.WriteLine(TotalCopies(3, 5, 7, 2));
+            //static int TotalCopies(params int[] copies)
+            //{
+            //    int total = 0;
+            //    foreach (int copy in copies)
+            //    {
+            //        total += copy;
+            //    }
+            //    return total;
+            //}
+            //Console.WriteLine(TotalCopies(3, 5));
+            //Console.WriteLine(TotalCopies(3, 5, 7, 2));
 
             #endregion
         }
